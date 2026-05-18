@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pkl
+*.pyo
+*.egg-info/
+.DS_Store
+*.csv
+catboost_info/
